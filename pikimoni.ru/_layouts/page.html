@@ -1,12 +1,12 @@
 ---
 layout: default
 ---
-<section class="page-hero">
+<section class="page-hero{% if page.url == '/vhod/' %} login-page-hero{% endif %}">
   <div class="wrap">
     <h1>{{ page.title | escape }}</h1>
     {% if page.intro %}<p class="lead">{{ page.intro | escape }}</p>{% endif %}
   </div>
 </section>
-<div class="content">
+<div class="content{% if page.url == '/vhod/' %} login-content{% endif %}">
   {{ content }}
 </div>

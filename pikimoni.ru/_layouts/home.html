@@ -10,8 +10,6 @@ layout: default
       <h1>{{ home.introduction | escape }}</h1>
       <p><a class="button" href="{{ '/vhod/' | relative_url }}">{{ home.start_label | escape }}</a> <a class="button alt" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
       <p><a class="button" href="{{ home.video.url | escape }}">{{ home.video.label | escape }}</a></p>
-      <h2>{{ home.examples_title | escape }}</h2>
-      <p>{% for example in home.examples %}{% unless forloop.first %} · {% endunless %}<a href="{{ example.url | escape }}">{{ example.label | escape }}</a>{% endfor %}</p>
     </div>
     <aside class="hero-card">
       <h2>{{ home.headline | escape }}</h2>
@@ -20,6 +18,16 @@ layout: default
       <p>{{ home.author_description | escape }}</p>
       <a href="{{ home.story.url | escape }}">{{ home.story.label | escape }}</a> · <a href="{{ home.author_vk | escape }}">VK</a>
     </aside>
+  </div>
+</section>
+<section class="section lesson-examples">
+  <div class="wrap">
+    <h2>{{ home.examples_title | escape }}</h2>
+    <div class="lesson-example-buttons">
+      {% for example in home.examples %}
+      <a class="button alt" href="{{ example.url | escape }}">{{ example.label | escape }}</a>
+      {% endfor %}
+    </div>
   </div>
 </section>
 <section class="section">
@@ -39,12 +47,18 @@ layout: default
     <p>{{ training_intro | escape }}<a href="{{ home.seminar.url | escape }}">{{ home.seminar.label | escape }}</a></p>
   </div>
 </section>
-<section class="section tint">
-  <div class="wrap">
-    <h2>{{ home.benefits_title | escape }}</h2>
-    <div class="grid">
+<section class="section benefits-section">
+  <div class="wrap benefits-wrap">
+    <h2 class="benefits-title">{{ home.benefits_title | escape }}</h2>
+    <div class="benefits-list">
       {% for benefit in home.benefits %}
-      <article class="card"><h3>{{ benefit.title | escape }}</h3><p>{{ benefit.description | escape }}</p></article>
+      <article class="benefit-item">
+        <span class="benefit-check" aria-hidden="true"></span>
+        <div class="benefit-content">
+          <h3>{{ benefit.title | escape }}</h3>
+          <p>{{ benefit.description | escape }}</p>
+        </div>
+      </article>
       {% endfor %}
     </div>
   </div>

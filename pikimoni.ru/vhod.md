@@ -4,33 +4,34 @@ title: Вход и регистрация на платформе PIKIMONI
 permalink: /vhod/
 intro: Вход по имеющемуся аккаунту, регистрация новых учителей, родителей и школ
 ---
-[Pегистрация для онлайн школ](#school-registration)
+<div class="login-actions">
+  <a class="login-action" href="https://i-love-english.pikimoni.net/home.html">
+    <span class="login-action-copy">
+      <strong>Вход на PIKIMONI</strong>
+      <span>Если вы уже зарегистрированы и имеете на PIKIMONI свой аккаунт</span>
+    </span>
+    <span class="login-action-arrow" aria-hidden="true"></span>
+  </a>
 
-## Вход на PIKIMONI
+  <a class="login-action" href="https://www.mirgovorit.ru/online_teaching/teacher_cabinet">
+    <span class="login-action-copy">
+      <strong>Регистрация для новых учителей</strong>
+    </span>
+    <span class="login-action-arrow" aria-hidden="true"></span>
+  </a>
 
-Если вы уже зарегистрированы и имеете на PIKIMONI свой аккаунт.
+  <a class="login-action" href="https://www.mirgovorit.ru/online_teaching/parent_cabinet">
+    <span class="login-action-copy">
+      <strong>Регистрация для родителей</strong>
+    </span>
+    <span class="login-action-arrow" aria-hidden="true"></span>
+  </a>
 
-[Вход на PIKIMONI](https://i-love-english.pikimoni.net/home.html)
-
-## Регистрация для новых учителей
-
-Онлайн преподавание на PIKIMONI возможно как индивидуально, так и в группе. Вы сможете расширить географию своих учеников и проводить уроки из любой точки на карте мира. Подготовка к уроку не займет много времени. Весь материал представлен по урокам, как в книге для учителя. Меняйте и модифицируйте по своему усмотрению готовые планы уроков, используйте дополнительную наглядность и множество увлекательных онлайн игр.
-
-[Регистрация для новых учителей](https://www.mirgovorit.ru/online_teaching/teacher_cabinet)
-
-## Pегистрация для родителей
-
-Зарегистрироваться на PIKIMONI можно через платформу МирГоворит. Там же, заполнив анкету, вы сможете:
-
-- Найти квалифицированного педагога, работающего по методике, в любой стране, регионе через нашу платформу;
-- Выбрать удобную форму занятий (индивидуально или в мини-группе);
-- Записать ребёнка на пробный онлайн-урок по любой из ступеней, чтобы оценить комфорт и эффективность формата.
-
-[Pегистрация для родителей](https://www.mirgovorit.ru/online_teaching/parent_cabinet)
-
-## Регистрация онлайн-школ
-{: #school-registration}
-
-Если у вас онлайн-школа, можно зарегистрироваться на PIKIMONI в качестве руководителя и администрировать занятия в вашей школе. Вы сможете приглашать учителей МирГоворит к сотрудничеству, оплачивать им нужные ступени, регистрировать учеников школы и формировать онлайн-группы. Для создания аккаунта школы, обратитесь к автору платформы в ТГ или ВК
-
-[https://vk.ru/pikimoni16](https://vk.ru/pikimoni16) [t.me/pikimoni16](https://t.me/pikimoni16)
+  <a class="login-action" href="https://t.me/pikimoni16">
+    <span class="login-action-copy">
+      <strong>Регистрация для онлайн школ</strong>
+      <span>Для создания аккаунта школы, обратитесь к автору платформы в ТГ или ВК</span>
+    </span>
+    <span class="login-action-arrow" aria-hidden="true"></span>
+  </a>
+</div>
